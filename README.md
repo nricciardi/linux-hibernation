@@ -147,6 +147,16 @@ Close and save `resume.conf` file and then run:
 sudo dracut --force
 ```
 
+### antiX (antiX-26 “Stephen Kapos”)
+
+On antiX there is not `initramfs`
+
+Use the make-fstab script :
+
+```
+sudo make-fstab
+```
+
 ## 5. Test Hibernation
 
 Reboot your system to apply the changes:
@@ -164,6 +174,20 @@ sudo systemctl hibernate
 If everything is set up correctly, your system should hibernate and resume successfully.
 
 In particular, it should restart as a normal boot (you should see the GRUB interfaces), but loading the contents.
+
+### antiX (antiX-26 “Stephen Kapos”)
+
+Reboot and hibernate commands for antiX
+
+Reboot:
+```
+desktop-session-exit -r
+```
+
+Hibernate:
+```
+desktop-session-exit -H
+```
 
 ## 6. Add "hibernate" button to power menu
 
